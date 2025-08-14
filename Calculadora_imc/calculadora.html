@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Calculadora de IMC</h1>
+
+  <!-- Imagem da Rute Coach com nome sobreposto -->
+  <div class="imagem-rute">
+    <img src="/img/Rute.jpg" alt="Rute Coach" id="foto-Rute" />
+    <div class="nome-rute">Rute Coach</div>
+  </div>
+
+  <label for="nome">Nome:</label>
+  <input type="text" id="nome" placeholder="Digite seu nome" />
+
+  <label for="peso">Peso (kg):</label>
+  <input type="number" id="peso" placeholder="Ex: 70" step="0.1" />
+
+  <label for="altura">Altura (m):</label>
+  <input type="number" id="altura": 1.75" step="0.01" />
+
+  <button onclick="calcularIMC()">Calcular IMC</button>
+
+  <div id="resultado"></div>
+
+  <footer>
+  <p style="text-align: center; margin-top: 40px;">
+    <a href="https://www.instagram.com/rutefreitascoach/" target="_blank" style="color: white;">Rute Coach</a>
+  </p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
